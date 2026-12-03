@@ -1,0 +1,19 @@
+{
+  "engine": "supertonic",
+  "model": "supertonic-3",
+  "lang": "es",
+  "voice_a": "M1",
+  "voice_b": "M4",
+  "timbre_a": 0.6,
+  "rhythm_a": 0.5,
+  "steps": 24,
+  "speed_pattern": [1.0, 1.05, 0.98, 1.03],
+  "pause_after_sentence": [0.35, 0.42, 0.38],
+  "pause_after_clause": [0.18, 0.22],
+  "split_over_words": 14,
+  "breaths_dir": null,
+  "breath_min_words": 8,
+  "breath_gain_db": -14,
+  "pitch_factor": 1.0,
+  "post_chain": "highpass=f=90,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1.2:g=2,equalizer=f=5000:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=2:attack=10:release=150,loudnorm=I=-16:TP=-1.5:LRA=10"
+}
